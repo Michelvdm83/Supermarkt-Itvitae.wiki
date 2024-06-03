@@ -1,4 +1,4 @@
-## Customer 
+## Customer
 * customer must be able to search for product (without having to login)
 * customer must be able to view a product page (without having to login)
 * customer must be able to add a product to his shopping cart (with amount)
