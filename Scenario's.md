@@ -15,5 +15,5 @@
 * a description
 * a price
 * extra - a picture
-### extra - managers must be able to view a page of must bought items
+### extra - managers must be able to view a page of must bought products 
 ### extra - on sale page
