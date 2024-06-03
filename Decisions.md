@@ -17,3 +17,5 @@
 ### Tools:
 - Intellij
 - IJ Action on Save
+   - Reformat Code
+   - Optimize Imports
