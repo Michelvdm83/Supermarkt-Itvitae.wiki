@@ -14,5 +14,14 @@
    - Reformat Code
    - Optimize Imports
 
+### Database
+- Postgres
+
 ### Libraries
 #### Front-end
+- Tailwind CSS
+- Javascript
+
+#### Back-end
+- Lombok
+- Spring Boot
