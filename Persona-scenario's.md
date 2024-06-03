@@ -6,14 +6,14 @@
 * customer must be able to checkout his shoppingcard
 
 ## Manager
-# extra - on sale page
-# product page
+### extra - on sale page
+### product page
 * managers must be able to edit the description
 * managers must be able to edit the price
 * extra - managers must be able to put a product on sale
-# managers must be able to add new a product, with:
+### managers must be able to add new a product, with:
 * a name
 * a description
 * a price
 * extra - a picture
-# extra - managers must be able to view a page of must bought items
+### extra - managers must be able to view a page of must bought items
