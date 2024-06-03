@@ -16,5 +16,6 @@
 * products must have a price
 * extra - product can have a picture
 
+### other manager's pages
 * extra - managers must be able to view a page of must bought products 
 * extra - on sale page
