@@ -1,0 +1,7 @@
+![IMG-20240603-WA0003](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/d409d942-5439-42b5-83f4-f5789d80fecc)
+![IMG-20240603-WA0001](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/ef6da010-258c-4300-beee-5596e4574f33)
+![IMG-20240603-WA0002](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/383efa11-da82-4d70-a56c-18b45db4e8b4)
+![20240604_100219](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/48e122f5-f24b-4f60-84d7-2a43dd271f00)
+![20240604_100153](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/6dfb840b-15a2-41af-b6f1-0231d13466a7)
+![20240604_100215](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/f91f1c23-e869-47c5-9423-3a215ff77da1)
+![20240604_100141](https://github.com/Michelvdm83/Supermarkt-Itvitae/assets/140594903/836e19d3-f990-4bc5-89d7-4a0d3f84fe21)
