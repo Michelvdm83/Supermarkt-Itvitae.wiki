@@ -8,6 +8,11 @@
 1. Banner
 2. Categrories in small boxes next to each other
 
+## Product page
+1. Name, description, price(s)
+2. Add to cart-button (only if logged in as customer)
+3. Change and delete buttons (if logged in as manager)
+
 ## Sales page
 1. Banner
 2. All sales products in wide boxes under each other
