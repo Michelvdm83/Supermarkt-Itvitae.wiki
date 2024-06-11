@@ -37,7 +37,7 @@
 3. Most bought products in small boxes next to each other
 
 ## Personal Info page
-1. Change Info
+1. Allow customer to change password and name
 
 ## Manager
 1. Log out
